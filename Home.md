@@ -58,7 +58,7 @@
 
 > **注意**：通过网络导入 [Github\_配置文件链接](#Github_配置文件链接 "点击前往“Github_配置文件链接”") 的配置文件需能够访问 _<https://raw.githubusercontent.com>_。
 >
-> **提示**：无法访问的可使用 [Gitee\_配置文件链接](#Gitee_配置文件链接 "点击前往“Gitee_配置文件链接”")。
+> **提示**：无法访问的可使用 [JSDelivr\_配置文件链接](#JSDelivr_配置文件链接 "点击前往“JSDelivr_配置文件链接”")。
 
 ## 配置文件及其来源
 
@@ -92,7 +92,7 @@ rules:
 - [Public from V9999](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Profiles/Public%20from%20V9999.yml "“Public from V9999”链接（“右击”后选择“复制链接”）")
 - [Public from FQD](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Profiles/Public%20from%20FQD.yml "“Public from FQD”链接（“右击”后选择“复制链接”）")
 
-> **注意**：Gitee 上的链接存在一定的**更新延迟**。
+> **注意**：JSDelivr 上的链接存在一定的**更新延迟**。
 
 ## 文档更新日志
 
