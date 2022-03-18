@@ -1,6 +1,6 @@
 # 配置文件
 
-## 导入方法
+## 配置文件导入方法
 
 ### [Clash_for_Windows](https://github.com/Fndroid/clash_for_windows_pkg "Fndroid/clash_for_windows_pkg: A Windows/macOS GUI based on Clash.") 本地导入
 
@@ -8,51 +8,51 @@
 
 1. 直接将配置文件（无需解压）拖入 [Clash for Windows](https://github.com/Fndroid/clash_for_windows_pkg "Fndroid/clash_for_windows_pkg: A Windows/macOS GUI based on Clash.") **Profiles** 页面。
 
-   ![Clash for Windows-本地导入-直接拖拽导入](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-直接拖拽导入.png "Clash for Windows-本地导入-直接拖拽导入")
+   ![Clash for Windows-本地导入-直接拖拽导入](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-直接拖拽导入.png "Clash for Windows-本地导入-直接拖拽导入")
 
    > **注意**：直接拖拽导入可能会导致如下图所示的**找不到配置文件**的问题，如遇到此问题请**使用其他方法**导入配置文件。
    >
-   > ![Clash for Windows-本地导入-直接拖拽导入-错误](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-直接拖拽导入-错误.png "Clash for Windows-本地导入-直接拖拽导入-错误")
+   > ![Clash for Windows-本地导入-直接拖拽导入-错误](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-直接拖拽导入-错误.png "Clash for Windows-本地导入-直接拖拽导入-错误")
 
 #### 通过\_Import\_按钮导入
 
 1. 解压 **Profiles** 文件夹
 
-   ![Clash for Windows-本地导入-通过 Import 按钮导入-解压 Profiles 文件夹](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-解压_Profiles_文件夹.png "Clash for Windows-本地导入-通过 Import 按钮导入-解压 Profiles 文件夹")
+   ![Clash for Windows-本地导入-通过 Import 按钮导入-解压 Profiles 文件夹](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-解压_Profiles_文件夹.png "Clash for Windows-本地导入-通过 Import 按钮导入-解压 Profiles 文件夹")
 
 2. 点击 **Import** 按钮
 
-   ![Clash for Windows-本地导入-通过 Import 按钮导入-点击 Import 按钮](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-点击_Import_按钮.png "Clash for Windows-本地导入-通过 Import 按钮导入-点击 Import 按钮")
+   ![Clash for Windows-本地导入-通过 Import 按钮导入-点击 Import 按钮](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-点击_Import_按钮.png "Clash for Windows-本地导入-通过 Import 按钮导入-点击 Import 按钮")
 
 3. 定位 **Profiles** 文件夹
 
-   ![Clash for Windows-本地导入-通过 Import 按钮导入-定位 Profiles 文件夹](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-定位_Profiles_文件夹.png "Clash for Windows-本地导入-通过 Import 按钮导入-定位 Profiles 文件夹")
+   ![Clash for Windows-本地导入-通过 Import 按钮导入-定位 Profiles 文件夹](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-定位_Profiles_文件夹.png "Clash for Windows-本地导入-通过 Import 按钮导入-定位 Profiles 文件夹")
 
 4. 选中配置文件并打开
 
-   ![Clash for Windows-本地导入-通过 Import 按钮导入-选中配置文件并打开](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-选中配置文件并打开.png "Clash for Windows-本地导入-通过 Import 按钮导入-选中配置文件并打开")
+   ![Clash for Windows-本地导入-通过 Import 按钮导入-选中配置文件并打开](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-选中配置文件并打开.png "Clash for Windows-本地导入-通过 Import 按钮导入-选中配置文件并打开")
 
    > **注意**：本操作**不支持多选**，如有多个文件需**重复 2 ~ 4 步**。
 
 5. 导入成功
 
-   ![Clash for Windows-本地导入-通过 Import 按钮导入-导入成功](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-导入成功.png "Clash for Windows-本地导入-通过 Import 按钮导入-导入成功")
+   ![Clash for Windows-本地导入-通过 Import 按钮导入-导入成功](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-本地导入-通过_Import_按钮导入-导入成功.png "Clash for Windows-本地导入-通过 Import 按钮导入-导入成功")
 
 ### [Clash_for_Windows](https://github.com/Fndroid/clash_for_windows_pkg "Fndroid/clash_for_windows_pkg: A Windows/macOS GUI based on Clash.") 网络导入
 
 1. 复制配置链接
 
-   ![Clash for Windows-网络导入-复制配置链接](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-网络导入-复制配置链接.png "Clash for Windows-网络导入-复制配置链接")
+   ![Clash for Windows-网络导入-复制配置链接](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-网络导入-复制配置链接.png "Clash for Windows-网络导入-复制配置链接")
 
    > **提示**：本项目[配置文件链接](#配置文件链接 "点击前往“配置文件链接”")。
 
 2. 粘贴配置链接并点击 **Download** 按钮下载
 
-   ![Clash for Windows-网络导入-粘贴配置链接并下载](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-网络导入-粘贴配置链接并下载.png "Clash for Windows-网络导入-粘贴配置链接并下载")
+   ![Clash for Windows-网络导入-粘贴配置链接并下载](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-网络导入-粘贴配置链接并下载.png "Clash for Windows-网络导入-粘贴配置链接并下载")
 
 3. 导入成功
 
-   ![Clash for Windows-网络导入-导入成功](https://github.com/Shuery-Shuai/Profiles_for_Clash/blob/main/Pictures/Clash_for_Windows-网络导入-导入成功.png "Clash for Windows-网络导入-导入成功")
+   ![Clash for Windows-网络导入-导入成功](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Pictures/Clash_for_Windows-网络导入-导入成功.png "Clash for Windows-网络导入-导入成功")
 
    > **注意**：网络导入成功后会**自动**将配置切换至**刚刚导入的配置**。
 
@@ -87,10 +87,10 @@ rules:
 - [Public from V9999](https://raw.githubusercontent.com/Shuery-Shuai/Profiles_for_Clash/main/Profiles/Public%20from%20V9999.yml "“Public from V9999”链接（“右击”后选择“复制链接”）")
 - [Public from FQD](https://raw.githubusercontent.com/Shuery-Shuai/Profiles_for_Clash/main/Profiles/Public%20from%20FQD.yml "“Public from FQD”链接（“右击”后选择“复制链接”）")
 
-### Gitee\_配置文件链接
+### JSDelivr\_配置文件链接
 
-- [Public from V9999](https://gitee.com/Shuery-Shuai/Profiles_for_Clash/raw/main/Profiles/Public%20from%20V9999.yml "“Public from V9999”链接（“右击”后选择“复制链接”）")
-- [Public from FQD](https://gitee.com/Shuery-Shuai/Profiles_for_Clash/raw/main/Profiles/Public%20from%20FQD.yml "“Public from FQD”链接（“右击”后选择“复制链接”）")
+- [Public from V9999](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Profiles/Public%20from%20V9999.yml "“Public from V9999”链接（“右击”后选择“复制链接”）")
+- [Public from FQD](https://cdn.jsdelivr.net/gh/Shuery-Shuai/Profiles_for_Clash@master/Profiles/Public%20from%20FQD.yml "“Public from FQD”链接（“右击”后选择“复制链接”）")
 
 > **注意**：Gitee 上的链接存在一定的**更新延迟**。
 
@@ -122,3 +122,6 @@ rules:
 - 2021/10/16 08:22:46
     1. 更改标题空格为下划线以方便跳转；
     2. 更新配置文件链接。
+- 2021/03/18 11:45:38
+    1. 去除 Gitee 链接，改为 JSDELIVR 访问。
+    2. 图片也改为使用 JSDELIVR 访问。
