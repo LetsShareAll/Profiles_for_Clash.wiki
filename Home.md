@@ -1,6 +1,6 @@
-# 目录
+# 请前往 [PFC 文档](https://pfc.letsshareall.com "Profiles for Clash 文档 | 适用于 Clash 的配置文件") 查看教程
 
-现已将 Wiki 部署为网页以获取更好的体验。由[此](https://pfc.letsshareall.com)进。
+现已将 Wiki 部署为网页以获取更好的体验。由[此](https://pfc.letsshareall.com "Profiles for Clash 文档 | 适用于 Clash 的配置文件")进。
 
 > **警告**：通过使用特殊方式访问外网时请**严格遵守当地法律法规**，**禁止借此进行传播“黄、赌、毒”等违法犯罪活动**。节点均来自网络收集，由网友免费提供，请**勿使用节点进行 BT 下载**。
 >
